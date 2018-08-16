@@ -3,6 +3,6 @@ Estudamos e alteramos os códigos do tutorial de platformer 2d da Godot.
 Invertemos o movimento do personagem e tentamos fazer o sistema de puxar/empurrar caixas (que ainda possui problemas: a caixa não desliza da maneira que queríamos).
 
 ## Reunião do dia 15/08/2018
-* Temos um personagem com atributos que definem se o movimento é espelhado horizontalmente, verticalmente ou ambos.
+* Temos um personagem com atributos que definem se o movimento é espelhado horizontalmente, verticalmente ou ambos. Ele também consegue puxar e empurrar caixas.
 * Temos botões que funcionam quando pressionados e alavancas com as quais o jogador pode interagir.
 * Temos uma tentativa de implementação de um chão quebrável (há alguns problemas com a função free()).
