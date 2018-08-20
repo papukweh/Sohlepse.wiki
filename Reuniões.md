@@ -11,4 +11,5 @@ Invertemos o movimento do personagem e tentamos fazer o sistema de puxar/empurra
 * A física do movimento do personagem foi melhorada.
 * Consertamos alguns bugs de colisão com a caixa.
 * Temos um tileset provisório.
+* Temos um endgoal e conseguimos mudar de fase.
 * Tentamos arrumar a colisão dos chãos quebráveis.
