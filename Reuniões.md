@@ -6,3 +6,9 @@ Invertemos o movimento do personagem e tentamos fazer o sistema de puxar/empurra
 * Temos um personagem com atributos que definem se o movimento é espelhado horizontalmente, verticalmente ou ambos. Ele também consegue puxar e empurrar caixas.
 * Temos botões que funcionam quando pressionados e alavancas com as quais o jogador pode interagir.
 * Temos uma tentativa de implementação de um chão quebrável (há alguns problemas com a função free()).
+
+## Reunião do dia 20/08/2018
+* A física do movimento do personagem foi melhorada.
+* Consertamos alguns bugs de colisão com a caixa.
+* Temos um tileset provisório.
+* Tentamos arrumar a colisão dos chãos quebráveis.
