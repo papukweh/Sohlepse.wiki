@@ -13,3 +13,8 @@ Invertemos o movimento do personagem e tentamos fazer o sistema de puxar/empurra
 * Temos um tileset provisório.
 * Temos um endgoal e conseguimos mudar de fase.
 * Tentamos arrumar a colisão dos chãos quebráveis.
+
+## Reunião do dia 22/08/2018
+* Temos duas telas com câmeras que seguem o jogador e seu clone.
+* O jogador agora pode morrer por queda ou se encostar em tiles especiais, como fogo.
+* Temos um tileset melhorado e assets para o player, endgoal e caixa.
