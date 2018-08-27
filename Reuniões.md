@@ -16,5 +16,12 @@ Invertemos o movimento do personagem e tentamos fazer o sistema de puxar/empurra
 
 ## Reunião do dia 22/08/2018
 * Temos duas telas com câmeras que seguem o jogador e seu clone.
-* O jogador agora pode morrer por queda ou se encostar em tiles especiais, como fogo.
-* Temos um tileset melhorado e assets para o player, endgoal e caixa.
+* O jogador agora pode morrer por queda ou se encostar em tiles especiais, como lava.
+* Temos um tileset melhorado e assets para o player, endgoal, caixa, lava, água e paredes.
+
+## Reunião do dia 27/08/2018
+* Temos um menu de seleção de fases desbloqueáveis e um arquivo que salva (permanentemente) o progresso do jogador.
+* Temos assets para botões e alavancas.
+* O jogador agora tem sua velocidade diminuída dependendo do terreno onde se encontra (fica mais lento na água, por exemplo).
+* Temos um menu principal com as opções de continuar, selecionar fase, opções, créditos e sair do jogo.
+* Aumentamos a resolução do jogo.
