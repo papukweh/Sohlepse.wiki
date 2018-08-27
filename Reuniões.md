@@ -22,6 +22,7 @@ Invertemos o movimento do personagem e tentamos fazer o sistema de puxar/empurra
 ## Reunião do dia 27/08/2018
 * Temos um menu de seleção de fases desbloqueáveis e um arquivo que salva (permanentemente) o progresso do jogador.
 * Temos assets para botões e alavancas.
+* Nosso endgoal foi alterado para suportar mais de um jogador.
 * O jogador agora tem sua velocidade diminuída dependendo do terreno onde se encontra (fica mais lento na água, por exemplo).
 * Temos um menu principal com as opções de continuar, selecionar fase, opções, créditos e sair do jogo.
 * Aumentamos a resolução do jogo.
