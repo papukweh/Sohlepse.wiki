@@ -26,3 +26,9 @@ Invertemos o movimento do personagem e tentamos fazer o sistema de puxar/empurra
 * O jogador agora tem sua velocidade diminuída dependendo do terreno onde se encontra (fica mais lento na água, por exemplo).
 * Temos um menu principal com as opções de continuar, selecionar fase, opções, créditos e sair do jogo.
 * Aumentamos a resolução do jogo.
+
+## Reunião do dia 29/08/2018
+* Temos menus mais bonitos, com botões de voltar e uso do teclado para selecionar as opções.
+* Nosso tile de água agora funciona melhor para tiles adjacentes.
+* O Stage Manager agora pode receber informação da quantidade de câmeras/repartições necessárias em cada fase.
+* Mecânica dos clones parcialmente implementada.
