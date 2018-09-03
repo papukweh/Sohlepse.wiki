@@ -32,3 +32,12 @@ Invertemos o movimento do personagem e tentamos fazer o sistema de puxar/empurra
 * Nosso tile de água agora funciona melhor para tiles adjacentes.
 * O Stage Manager agora pode receber informação da quantidade de câmeras/repartições necessárias em cada fase.
 * Mecânica dos clones parcialmente implementada.
+
+## Reunião do dia 03/09/2018
+* Sistema de clones finalizado.
+* Arquivos foram organizados em diretórios.
+* Confirmação para sair no menu in-game, bug fixes nos menus.
+* Temos plataformas de pulo (one-way) e plataformas que se movem.
+* Botões e alavanca agora servem para objetos genéricos.
+* Espinhos acionáveis implementados.
+* Começamos a fazer as fases iniciais de tutorial do jogo.
