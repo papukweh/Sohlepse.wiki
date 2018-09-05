@@ -1,6 +1,6 @@
 ## Reunião do dia 13/08/2018
-Estudamos e alteramos os códigos do tutorial de platformer 2d da Godot.
-Invertemos o movimento do personagem e tentamos fazer o sistema de puxar/empurrar caixas (que ainda possui problemas: a caixa não desliza da maneira que queríamos).
+*Estudamos e alteramos os códigos do tutorial de platformer 2d da Godot.
+*Invertemos o movimento do personagem e tentamos fazer o sistema de puxar/empurrar caixas (que ainda possui problemas: a caixa não desliza da maneira que queríamos).
 
 ## Reunião do dia 15/08/2018
 * Temos um personagem com atributos que definem se o movimento é espelhado horizontalmente, verticalmente ou ambos. Ele também consegue puxar e empurrar caixas.
@@ -41,3 +41,11 @@ Invertemos o movimento do personagem e tentamos fazer o sistema de puxar/empurra
 * Botões e alavanca agora servem para objetos genéricos.
 * Espinhos acionáveis implementados.
 * Começamos a fazer as fases iniciais de tutorial do jogo.
+
+## Reunião do dia 05/09/2018
+* Caixa não fica mais presa em certos lugares.
+* Sistema de clones arrumado (número máximo de clones, interação deles com objetos e reset completo da fase ao criá-los).
+* Física do player em cima da plataforma móvel consertada.
+* Sprite do player e sua animação de morte agora estão espelhadas.
+* Temos um menu para checagem dos controles do jogo dentro do menu de pause.
+* Continuação da criação de fases tutoriais.
