@@ -49,3 +49,10 @@
 * Sprite do player e sua animação de morte agora estão espelhadas.
 * Temos um menu para checagem dos controles do jogo dentro do menu de pause.
 * Continuação da criação de fases tutoriais.
+
+## Reunião do dia 10/09/2018
+* Duas novas fases estão em progresso.
+* Player agora pode morrer esmagado.
+* Tile adicional de chão adicionado.
+* Consertado bug com espelho do player.
+* Alavancas e botões agora emitem sinais para grupos de Nodes.
