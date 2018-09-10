@@ -1,0 +1,34 @@
+# Reuniões de Setembro
+
+**1. [03/09/2018](#1)**
+
+**2. [05/09/2018](#2)**
+
+**3. [10/09/2018](#3)**
+
+<a name="1"></a>
+## Reunião do dia 03/09/2018
+* Sistema de clones finalizado.
+* Arquivos foram organizados em diretórios.
+* Confirmação para sair no menu in-game, bug fixes nos menus.
+* Temos plataformas de pulo (one-way) e plataformas que se movem.
+* Botões e alavanca agora servem para objetos genéricos.
+* Espinhos acionáveis implementados.
+* Começamos a fazer as fases iniciais de tutorial do jogo.
+
+<a name="2"></a>
+## Reunião do dia 05/09/2018
+* Caixa não fica mais presa em certos lugares.
+* Sistema de clones arrumado (número máximo de clones, interação deles com objetos e reset completo da fase ao criá-los).
+* Física do player em cima da plataforma móvel consertada.
+* Sprite do player e sua animação de morte agora estão espelhadas.
+* Temos um menu para checagem dos controles do jogo dentro do menu de pause.
+* Continuação da criação de fases tutoriais.
+
+<a name="3"></a>
+## Reunião do dia 10/09/2018
+* Duas novas fases estão em progresso.
+* Player agora pode morrer esmagado.
+* Tile adicional de chão adicionado.
+* Consertado bug com espelho do player.
+* Alavancas e botões agora emitem sinais para grupos de Nodes.
