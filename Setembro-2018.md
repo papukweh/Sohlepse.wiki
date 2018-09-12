@@ -6,6 +6,8 @@
 
 **3. [10/09/2018](#3)**
 
+**4. [12/09/2018](#4)**
+
 <a name="1"></a>
 ## Reunião do dia 03/09/2018
 * Sistema de clones finalizado.
@@ -32,3 +34,12 @@
 * Tile adicional de chão adicionado.
 * Consertado bug com espelho do player.
 * Alavancas e botões agora emitem sinais para grupos de Nodes.
+
+<a name="4"></a>
+## Reunião do dia 12/09/2018
+* Agora há um separador entre o lado real e o espelho.
+* Colocamos um raycast em cada pé do player para que ele conseguisse pular estando nas pontas dos tiles.
+* Pulo em plataforma one-way arrumado.
+* Modo diferente de ativar botões e alavancas.
+* Um objeto pode ser acionado por dois botões diferentes.
+* Mais uma fase tutorial pronta.
