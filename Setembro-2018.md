@@ -8,6 +8,8 @@
 
 **4. [12/09/2018](#4)**
 
+**5. [17/09/2018](#5)**
+
 <a name="1"></a>
 ## Reunião do dia 03/09/2018
 * Sistema de clones finalizado.
@@ -43,3 +45,10 @@
 * Modo diferente de ativar botões e alavancas.
 * Um objeto pode ser acionado por dois botões diferentes.
 * Mais uma fase tutorial pronta.
+
+<a name="5"></a>
+## Reunião do dia 17/09/2018
+* Mais uma fase em progresso.
+* Correção de bugs (ou tentativa de): botões que precisam ficar pressionados, caixas que não são empurradas quando deveriam, colisões bugadas.
+* Mudança no sistema de pulo - agora é um action_just_pressed()
+* Edição de fases anteriores para ficarem compatíveis com os novos botões.
