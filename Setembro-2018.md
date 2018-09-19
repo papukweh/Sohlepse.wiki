@@ -10,6 +10,8 @@
 
 **5. [17/09/2018](#5)**
 
+**6. [19/09/2018](#6)**
+
 <a name="1"></a>
 ## Reunião do dia 03/09/2018
 * Sistema de clones finalizado.
@@ -52,3 +54,14 @@
 * Correção de bugs (ou tentativa de): botões que precisam ficar pressionados, caixas que não são empurradas quando deveriam, colisões bugadas.
 * Mudança no sistema de pulo - agora é um action_just_pressed()
 * Edição de fases anteriores para ficarem compatíveis com os novos botões.
+
+<a name="6"></a>
+## Reunião do dia 19/09/2018
+* Brainstorm para a possível história.
+* GDD atualizado.
+* Tentativa de correção de bugs: dessincronização do player e caixas travadas.
+* Água arrumada com o novo sistema de pulo.
+* Plataformas que se movem com possibilidade de pulo de baixo para cima (one-way).
+* Plataformas estáticas agora evitam pulo duplo.
+* Início da modularização dos labels nos tutoriais.
+* Começamos a mudar o tutorial para primeira pessoa.
