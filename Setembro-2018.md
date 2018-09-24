@@ -12,6 +12,8 @@
 
 **6. [19/09/2018](#6)**
 
+**7. [24/09/2018](#7)**
+
 <a name="1"></a>
 ## Reunião do dia 03/09/2018
 * Sistema de clones finalizado.
@@ -65,3 +67,11 @@
 * Plataformas estáticas agora evitam pulo duplo.
 * Início da modularização dos labels nos tutoriais.
 * Começamos a mudar o tutorial para primeira pessoa.
+
+<a name="7"></a>
+## Reunião do dia 24/09/2018
+* Definimos os acontecimentos principais da história assim como o cenário, natureza das "cutscenes" e estrutura de atos.
+* Tentativa de separar fases teste de fases definitivas (pode ou não ter quebrado tudo).
+* Menu ainda mais modularizado.
+* Tentativa de arrumar plataformas que se movem one way.
+* Início de criação de 3 novas fases.
