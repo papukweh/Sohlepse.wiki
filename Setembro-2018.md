@@ -14,6 +14,8 @@
 
 **7. [24/09/2018](#7)**
 
+**8. [26/09/2018](#8)**
+
 <a name="1"></a>
 ## Reunião do dia 03/09/2018
 * Sistema de clones finalizado.
@@ -75,3 +77,10 @@
 * Menu ainda mais modularizado.
 * Tentativa de arrumar plataformas que se movem one way.
 * Início de criação de 3 novas fases.
+
+<a name="8"></a>
+## Reunião do dia 26/09/2018
+* Definimos a ordem e quantidade de fases.
+* Listamos os assets finais.
+* Definimos melhor as cutscenes do jogo.
+* Testamos a possibilidade de portar nosso jogo para Godot 3.1 Alpha (conserta o problema das plataformas que se movem mas quebra outras coisas).
