@@ -13,3 +13,7 @@
 
 <a name="2"></a>
 ## Reunião do dia 03/10/2018
+* Uma fase do Ato 1 e uma fase do Ato 3 concluídas.
+* Nova forma de espelhar as fases do Ato 1 quase completa.
+* Agora temos dois tipos de falling floor.
+* Tutoriais reescritos em primeira pessoa.
